@@ -1,0 +1,9 @@
+final baseUrlOwner = "http://10.0.2.2:8000/api/owner";
+const String baseHost = "http://10.0.2.2:8000";
+const String baseUrlRoom = "$baseHost/api/rooms"; // for API request only
+final baseUrlTenant = "http://10.0.2.2:8000/api/tenants";
+final baseUrlProperty = "http://10.0.2.2:8000/api/property";
+final baseUrlPayment = "http://10.0.2.2:8000/api/payments-model";
+final serverUrl = "";
+final imagePath = "http://10.0.2.2:8000";
+final urlLink = "http://10.0.2.2:8000/api";
